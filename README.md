@@ -33,6 +33,5 @@ I am a BSc graduate in Microbiology & Immunology from the Bangladesh University 
 ---
 
 ### ⮞ Connect With Me
-* **ınkedln:** https://www.linkedin.com/in/farhin-israt-meherin-05f001i13m/ 
 * **🇨🇻:** https://drive.google.com/file/d/1xjBZyj59UXFyqXEBqU0Bcjt_e3XzfOY-/view?usp=drive_link
 * **✉︎:** farhin.israt.meherin@gmail.com  
