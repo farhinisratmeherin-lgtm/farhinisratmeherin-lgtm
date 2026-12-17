@@ -30,8 +30,3 @@ I am a BSc graduate in Microbiology & Immunology from the Bangladesh University 
 * **Statistical Data Analysis in R** — CHIRAL Bangladesh (2026)
 * **Global Outreach Contributing Member** — American Society for Microbiology (ASM)
 
----
-
-### ⮞ Connect With Me
-* **🇨🇻:** https://drive.google.com/file/d/1xjBZyj59UXFyqXEBqU0Bcjt_e3XzfOY-/view?usp=drive_link
-* **✉︎:** farhin.israt.meherin@gmail.com  
